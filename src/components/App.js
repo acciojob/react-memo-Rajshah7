@@ -1,2 +1,16 @@
-<p>Now I can render any React component on any DOM node I want using ReactDOM.render</p>
+import ReactMemo from "./ReactMemo"
+import UseMemo from "./useMemo"
+import React from "react"
+
+const App = () => {
+    return(
+        <div>
+            <UseMemo />
+            <hr />
+            <ReactMemo />
+        </div>
+    )
+}
+
+export default App;
 
